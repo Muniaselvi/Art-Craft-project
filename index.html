@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Art & Craft Hub — discover, collect and sell digital art and handmade crafts.">
+  <title>Art & Craft Hub | Create. Discover. Sell.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="app">
+    <section id="welcome-screen" class="welcome-screen">
+      <nav class="welcome-nav"><a class="brand brand-light" href="#"><span class="brand-mark">✳</span><span>art<span class="brand-amp">&</span>craft hub</span></a><span class="welcome-note">A home for creative souls</span></nav>
+      <div class="welcome-content">
+        <div class="welcome-copy">
+          <span class="eyebrow light-eyebrow">THE CREATIVE MARKETPLACE</span>
+          <h1>Made with<br><em>imagination.</em></h1>
+          <p>Discover original digital art and one-of-a-kind handmade treasures from independent creators.</p>
+          <button class="btn btn-gold btn-large" id="get-started">Explore the world <span>→</span></button>
+          <div class="welcome-proof"><span>✦</span> Art made personal. Crafts made meaningful.</div>
+        </div>
+        <div class="welcome-art">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="welcome-image image-main"></div>
+          <div class="floating-note note-top"><span>✿</span><div><b>Made by creators</b><small>One-of-a-kind finds</small></div></div>
+          <div class="floating-note note-bottom"><span>♡</span><div><b>Find your favorite</b><small>Save it for later</small></div></div>
+          <div class="welcome-sticker">CREATE<br>WITH JOY</div>
+        </div>
+      </div>
+      <div class="welcome-footer"><span>ART & CRAFT HUB</span><span>CREATE · DISCOVER · SELL</span><span>EST. 2026</span></div>
+    </section>
+
+    <section id="login-screen" class="login-screen hidden">
+      <div class="login-visual"><a class="brand brand-light" href="#"><span class="brand-mark">✳</span><span>art<span class="brand-amp">&</span>craft hub</span></a><div><span class="eyebrow light-eyebrow">YOUR CREATIVE COMMUNITY</span><h2>Every creation<br>has a story.</h2><p>Come in, find inspiration, and share what you love.</p></div><span class="login-visual-foot">CREATE · DISCOVER · SELL</span></div>
+      <div class="login-form-wrap">
+        <div class="login-form">
+          <span class="eyebrow">WELCOME TO THE HUB</span><h2>Let's get started<span>.</span></h2><p class="muted">Choose how you want to experience the marketplace.</p>
+          <label for="username">Your name</label><input id="username" type="text" maxlength="30" placeholder="Enter your username" autocomplete="nickname">
+          <div class="role-label">I am here as a...</div>
+          <div class="role-options">
+            <button class="role-card selected" data-role="buyer" type="button"><span class="role-icon">♡</span><b>Buyer</b><small>Explore, collect & save</small></button>
+            <button class="role-card" data-role="artist" type="button"><span class="role-icon">✿</span><b>Artist / Seller</b><small>Share creations & sell</small></button>
+          </div>
+          <button class="btn btn-primary btn-full" id="continue-login">Continue to the hub <span>→</span></button>
+          <p class="tiny muted">Demo login · No password required</p>
+        </div>
+      </div>
+    </section>
+
+    <div id="marketplace" class="hidden">
+      <header class="site-header">
+        <a class="brand" href="#" data-view="home"><span class="brand-mark">✳</span><span>art<span class="brand-amp">&</span>craft hub</span></a>
+        <button class="mobile-menu-btn" id="mobile-menu" aria-label="Open menu">☰</button>
+        <nav class="main-nav" id="main-nav">
+          <button data-view="home" class="nav-link active">Home</button>
+          <button data-view="art" class="nav-link">Digital Art</button>
+          <button data-view="craft" class="nav-link">Handmade Crafts</button>
+          <button data-view="artists" class="nav-link">Creators</button>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn" data-view="wishlist" aria-label="Wishlist">♡<span id="wishlist-count" class="count-badge">0</span></button>
+          <button class="sell-header-btn" data-view="sell">＋ Sell your work</button>
+          <button class="avatar-btn" id="profile-shortcut" aria-label="Profile">A</button>
+        </div>
+      </header>
+
+      <main id="main-content">
+        <section id="home-view" class="view">
+          <div class="hero">
+            <div class="hero-copy"><span class="eyebrow light-eyebrow">A MARKETPLACE FOR IMAGINATION</span><h1>Find things<br>that feel <em>like you.</em></h1><p>Original digital art. Thoughtful handmade crafts. All made with a little extra heart.</p><div class="hero-buttons"><button class="btn btn-gold" data-view="art">Explore art <span>↗</span></button><button class="btn btn-outline-light" data-view="craft">Discover crafts</button></div><div class="hero-caption"><span>✦</span> Thoughtfully made by independent creators</div></div>
+            <div class="hero-collage"><div class="collage-photo collage-one"></div><div class="collage-photo collage-two"></div><div class="collage-photo collage-three"></div><div class="collage-sparkle">✳</div><div class="collage-label">A little<br>more wonder.</div></div>
+          </div>
+          <section class="section category-section"><div class="section-heading"><div><span class="eyebrow">EXPLORE YOUR INTEREST</span><h2>Two worlds. Endless creativity.</h2></div><span class="heading-aside">Pick a path to begin ↘</span></div>
+            <div class="category-grid">
+              <button class="category-tile art-tile" data-view="art"><span class="tile-number">01 / DIGITAL</span><span class="tile-title">Digital Art</span><span class="tile-desc">Prints, illustrations & visual stories</span><span class="tile-arrow">↗</span></button>
+              <button class="category-tile craft-tile" data-view="craft"><span class="tile-number">02 / HANDMADE</span><span class="tile-title">Handmade Crafts</span><span class="tile-desc">Beautiful objects made by hand</span><span class="tile-arrow">↗</span></button>
+            </div>
+          </section>
+          <section class="section"><div class="section-heading"><div><span class="eyebrow">CURATED FOR YOU</span><h2>Fresh from the makers</h2><p class="muted">A few lovely finds to brighten your day.</p></div><button class="text-link" data-view="art">Explore marketplace ↗</button></div><div id="featured-products" class="product-grid"></div></section>
+          <section class="creator-banner"><div><span class="eyebrow light-eyebrow">HAVE SOMETHING TO SHARE?</span><h2>Your creativity<br>belongs <em>here.</em></h2><p>Open your little shop and let the right people find your work.</p><button class="btn btn-gold" data-view="sell">Start selling <span>→</span></button></div><div class="creator-banner-art">✿<span>✳</span>♡</div></section>
+        </section>
+
+        <section id="art-view" class="view hidden">
+          <div class="page-hero art-page-hero"><span class="eyebrow">THE DIGITAL GALLERY</span><h1>Art that speaks<br><em>your language.</em></h1><p>Discover original digital paintings, illustrations and visual stories.</p></div>
+          <div class="section listing-section"><div class="listing-toolbar"><div><span class="eyebrow">THE COLLECTION</span><h2>Explore digital art</h2></div><div class="filter-controls"><input class="search-input" id="art-search" placeholder="⌕  Search artworks..." aria-label="Search artworks"><select id="art-category" aria-label="Filter art category"><option value="">All art categories</option><option>Digital Paintings</option><option>Illustrations</option><option>Abstract Art</option><option>Art Posters</option><option>Landscape Art</option><option>Portrait Art</option><option>Photography</option></select><select id="art-sort" aria-label="Sort artworks"><option value="newest">Newest first</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div></div><div id="art-products" class="product-grid"></div></div>
+        </section>
+
+        <section id="craft-view" class="view hidden">
+          <div class="page-hero craft-page-hero"><span class="eyebrow">MADE BY HAND, MADE WITH HEART</span><h1>Little things.<br><em>Big stories.</em></h1><p>Meet handmade treasures created slowly, thoughtfully and with love.</p></div>
+          <div class="section listing-section"><div class="listing-toolbar"><div><span class="eyebrow">THE MAKERS' MARKET</span><h2>Explore handmade crafts</h2></div><div class="filter-controls"><input class="search-input" id="craft-search" placeholder="⌕  Search crafts..." aria-label="Search crafts"><select id="craft-category" aria-label="Filter craft category"><option value="">All craft categories</option><option>Handmade Jewelry</option><option>Pottery</option><option>Wooden Crafts</option><option>Home Decor</option><option>Paper Crafts</option><option>Clay Crafts</option><option>Handmade Gifts</option><option>Macrame Crafts</option></select><select id="craft-sort" aria-label="Sort crafts"><option value="newest">Newest first</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div></div><div id="craft-products" class="product-grid"></div></div>
+        </section>
+
+        <section id="sell-view" class="view hidden">
+          <div class="page-hero sell-page-hero"><span class="eyebrow">YOUR CREATIVE SPACE</span><h1>Put your work<br><em>out into the world.</em></h1><p>Every great find starts with a creator brave enough to share it.</p></div>
+          <div class="form-card"><div class="form-intro"><span class="eyebrow">CREATE A LISTING</span><h2>Share your creation</h2><p class="muted">Tell us a little about the piece you made.</p></div>
+            <form id="product-form">
+              <div class="form-row"><div class="form-group"><label for="product-name">Product name *</label><input id="product-name" required maxlength="70" placeholder="e.g. Sunset over the hills"></div><div class="form-group"><label for="product-price">Price (₹) *</label><input id="product-price" type="number" required min="1" max="1000000" placeholder="e.g. 599"></div></div>
+              <div class="form-row"><div class="form-group"><label for="product-type">What are you sharing? *</label><select id="product-type" required><option value="">Choose Art or Craft</option><option value="art">Digital Art</option><option value="craft">Handmade Craft</option></select></div><div class="form-group"><label for="product-category">Category *</label><select id="product-category" required disabled><option value="">Choose product type first</option></select></div></div>
+              <div class="form-group"><label for="product-description">Description *</label><textarea id="product-description" rows="4" required maxlength="500" placeholder="Share the story, materials or inspiration behind your creation..."></textarea></div>
+              <div class="form-group"><label for="product-image">Product image *</label><label class="upload-box" for="product-image"><span class="upload-icon">＋</span><b>Choose an image</b><small>JPG, PNG or WEBP · Maximum 1.5 MB</small><img id="image-preview" class="image-preview hidden" alt="Product preview"></label><input id="product-image" class="visually-hidden" type="file" accept="image/png,image/jpeg,image/webp" required></div>
+              <button class="btn btn-primary btn-large" type="submit">Publish your creation <span>↗</span></button>
+              <p class="tiny muted">Demo marketplace: your listing is saved in this browser using LocalStorage.</p>
+            </form>
+          </div>
+        </section>
+
+        <section id="my-products-view" class="view hidden"><div class="simple-page-heading"><span class="eyebrow">YOUR STUDIO</span><h1>My creations<span>.</span></h1><p class="muted">Manage the work you've shared with the community.</p></div><div id="my-products-grid" class="product-grid section"></div></section>
+        <section id="sales-view" class="view hidden"><div class="simple-page-heading"><span class="eyebrow">YOUR SELLER DASHBOARD</span><h1>Sales overview<span>.</span></h1><p class="muted">A little look at how your creations are doing.</p></div><div id="sales-summary" class="stats-grid section"></div><div class="section"><h2 class="table-title">Sales history</h2><div id="sales-list" class="sales-list"></div></div></section>
+        <section id="wishlist-view" class="view hidden"><div class="simple-page-heading"><span class="eyebrow">SAVED WITH LOVE</span><h1>Your wishlist<span>.</span></h1><p class="muted">All the lovely things you want to come back to.</p></div><div id="wishlist-grid" class="product-grid section"></div></section>
+        <section id="artists-view" class="view hidden"><div class="simple-page-heading"><span class="eyebrow">MEET THE MAKERS</span><h1>Creative people<span>.</span></h1><p class="muted">Discover the artists and makers behind every creation.</p></div><div id="creators-grid" class="creator-grid section"></div></section>
+        <section id="profile-view" class="view hidden"><div class="simple-page-heading"><span class="eyebrow">YOUR ACCOUNT</span><h1>Your profile<span>.</span></h1></div><div id="profile-card" class="profile-card section"></div></section>
+        <section id="details-view" class="view hidden"><div id="product-details" class="details-wrap section"></div></section>
+      </main>
+      <footer class="site-footer"><a class="brand brand-light" href="#" data-view="home"><span class="brand-mark">✳</span><span>art<span class="brand-amp">&</span>craft hub</span></a><p>Made for the love of making. © <span id="year"></span> Art & Craft Hub.</p><span>CREATE · DISCOVER · SELL</span></footer>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+</body>
+</html>
